@@ -1,0 +1,15 @@
+# IDE files
+.vscode/
+
+# Build directories
+target/
+build/
+test-output/
+output/
+
+# Compiled files
+*.class
+*.jar
+
+# Logs
+*.log
